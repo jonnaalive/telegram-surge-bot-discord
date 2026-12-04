@@ -1,405 +1,5 @@
 [
   {
-    "ticker": "000660",
-    "company": "SK하이닉스",
-    "detected_at": "2026-11-26T20:52:06.125244",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "2026년 기준, AI 반도체 시장의 폭발적인 성장에 따른 HBM 수요 급증의 최대 수혜주로서, 압도적인 기술 리더십을 바탕으로 한 실적 개선 기대감이 기관의 집중적인 순매수를 유도했을 것입니다.",
-    "theme": "AI반도체 (HBM), 메모리반도체",
-    "watch_score": 9.5
-  },
-  {
-    "ticker": "V",
-    "company": "비자 (Visa)",
-    "detected_at": "2026-11-26T20:49:19.713655",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 경제 회복에 따른 소비자 지출 및 국경 간 거래 증가로 비자의 결제 볼륨이 확대되고 있습니다. 견고한 재무 실적과 디지털 결제 시장의 긍정적인 전망이 급등의 주요 사유입니다.",
-    "theme": "핀테크, 디지털 결제",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "192820",
-    "company": "코스맥스",
-    "detected_at": "2026-11-26T20:51:29.066986",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "한중 관계 개선과 K뷰티 수출 호조에 대한 기대감이 높아지면서 수요 증가가 예상됩니다. 연말 성수기를 앞두고 화장품 업계 전반에 대한 긍정적인 전망이 반영되고 있습니다.",
-    "theme": "K뷰티, 화장품",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-11-26T20:52:06.125238",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "2026년 기준, 반도체 업황 회복과 AI 가속화에 따른 HBM 및 파운드리 기술 경쟁력 강화가 기관의 대규모 순매수를 이끌었을 것으로 분석됩니다. 또한 스마트폰 시장에서의 프리미엄 전략 성공도 긍정적인 영향을 미쳤을 것입니다.",
-    "theme": "AI반도체, 파운드리, 메모리반도체, 스마트폰",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "NVDA",
-    "company": "엔비디아",
-    "detected_at": "2026-11-26T20:50:35.592603",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "JP모건은 AI 슈퍼사이클 지속을 전망하며 엔비디아를 AI 인프라의 핵심 수혜주로 추천했으나, 최근 시장 전체 기술주 급락 흐름과 밸류에이션 부담이 겹치며 일시적인 조정을 보였습니다.",
-    "theme": "AI 반도체, 빅테크, GPU",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "290500",
-    "company": "디케이티",
-    "detected_at": "2026-11-26T20:51:29.066989",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "삼성디스플레이 베트남 현지 법인과의 협력이 강화되며 FPCA 모듈 수요 증가 기대감이 커지고 있습니다. 스마트폰, 웨어러블, 자동차 전장 등 다양한 산업으로의 공급 확대 전망도 긍정적입니다.",
-    "theme": "디스플레이 부품, 전장부품",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "009150",
-    "company": "삼성전기",
-    "detected_at": "2026-11-26T20:51:48.646020",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 및 고성능 서버 시장 확대로 인한 고부가 MLCC 및 FC-BGA 기판 수요 증가 기대감과 전장용 부품 포트폴리오 강화가 투자 심리를 자극하며 주가 상승을 견인하고 있습니다. IT 전방 산업의 회복 신호도 긍정적입니다.",
-    "theme": "MLCC, FC-BGA, AI반도체, 전장부품, IT부품",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "MU",
-    "company": "마이크론 테크놀로지",
-    "detected_at": "2026-11-26T20:50:35.592609",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "JP모건은 AI 슈퍼사이클에 따른 고성능 메모리(HBM 등) 수요 증가를 예상하며 마이크론을 AI 인프라 수혜주로 추천했으나, 최근 시장 전체 기술주 급락 흐름에 동조하며 일시적인 조정을 겪었습니다.",
-    "theme": "AI 반도체, 메모리 반도체, HBM",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "053800",
-    "company": "안랩",
-    "detected_at": "2026-11-26T20:51:09.292639",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "사이버 보안 위협 증가 및 정부/기업의 디지털 전환 가속화에 따른 보안 솔루션 수요 증대가 급등의 주요 사유입니다. 보안 강화 정책의 수혜도 기대됩니다.",
-    "theme": "사이버 보안, 시스템 통합",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "036710",
-    "company": "심텍홀딩스",
-    "detected_at": "2026-11-26T20:51:29.066981",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "반도체 기판 테마에 대한 시장의 매수세가 유입되며 투자자 관심이 증가하고 있습니다. 특히 PCB 지주사 구조가 부각되며 긍정적인 평가를 받고 있습니다.",
-    "theme": "반도체 기판",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "000270",
-    "company": "기아",
-    "detected_at": "2026-11-26T20:51:48.646014",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "전기차 판매량 증가와 고수익 SUV 중심의 제품 믹스 개선으로 견조한 실적 성장이 지속될 것이라는 기대감이 주가를 끌어올리고 있습니다. 특히 미래 모빌리티 솔루션 기업으로의 전환 노력이 긍정적으로 평가됩니다.",
-    "theme": "전기차, 모빌리티, 자율주행, 고부가가치차",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "HEIA",
-    "company": "HEINEKEN",
-    "detected_at": "2026-11-26T20:49:50.048198",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "52주 신고가 돌파는 강력한 매수세와 긍정적인 시장 기대를 반영하며, 아시아 시장에서의 매출 증가와 프리미엄 제품군 강화가 성장을 견인하고 있습니다.",
-    "theme": "글로벌 소비재, 프리미엄 맥주",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "GEV",
-    "company": "GE 버노바",
-    "detected_at": "2026-11-26T20:50:35.592611",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "JP모건은 AI 슈퍼사이클이 지속됨에 따라 AI 데이터센터 등 막대한 전력을 요구하는 에너지 인프라 수요가 급증할 것으로 예상하며, GE 버노바를 비기술 섹터의 핵심 유망 종목으로 꼽았습니다.",
-    "theme": "에너지 인프라, 전력 설비, 재생에너지",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "CEG",
-    "company": "컨스텔레이션 에너지",
-    "detected_at": "2026-11-26T20:50:35.592614",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "JP모건은 AI 슈퍼사이클로 인한 데이터센터의 전력 수요 폭증을 예상하며, 안정적인 전력 생산 및 공급의 중요성을 강조하면서 컨스텔레이션 에너지를 에너지 인프라 분야의 수혜주로 제시했습니다.",
-    "theme": "에너지 인프라, 전력 생산, 유틸리티, 원자력",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "034030",
-    "company": "나이스디앤비",
-    "detected_at": "2026-11-26T20:51:09.292650",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기업 신용평가 및 기업 정보 서비스에 대한 수요 증가와 데이터 경제 활성화에 따른 데이터 사업 확장이 호실적을 견인했습니다. 지속적인 신규 서비스 개발도 긍정적입니다.",
-    "theme": "데이터 서비스, 기업 신용정보, B2B 데이터 솔루션",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "352770",
-    "company": "씨엔알리서치",
-    "detected_at": "2026-11-26T20:51:09.292661",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "바이오/제약 산업의 R&D 투자 확대와 CRO (임상시험수탁기관) 시장의 구조적 성장에 따른 수혜가 기대됩니다. 신약 개발을 위한 임상시험 위탁 수요 증가도 긍정적입니다.",
-    "theme": "CRO (임상시험수탁기관), 바이오/제약 서비스",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "068930",
-    "company": "디지털대성",
-    "detected_at": "2026-11-26T20:51:09.292648",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "양질의 온라인 교육 콘텐츠 경쟁력 강화와 입시 시장에서의 견고한 점유율 유지 덕분입니다. 학령인구 감소에도 불구하고 핵심 시장 내 입지 강화로 호실적을 달성했습니다.",
-    "theme": "온라인 교육, 에듀테크",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "204620",
-    "company": "글로벌텍스프리",
-    "detected_at": "2026-11-26T20:51:09.292652",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "해외 관광객 유입 증가에 따른 사후 면세 시장의 강력한 회복세와 리오프닝 수혜가 급등의 주요 원인입니다. 효율적인 시스템을 통한 시장 점유율 확대도 긍정적입니다.",
-    "theme": "관광, 리오프닝, 면세서비스",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "051160",
-    "company": "지어소프트",
-    "detected_at": "2026-11-26T20:51:09.292655",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "온라인 플랫폼 사업(오아시스마켓)의 성장과 신선식품 새벽배송 시장에서의 선점 효과가 실적을 견인했습니다. 물류 효율화 및 IT 솔루션 경쟁력 강화도 긍정적인 영향을 미쳤습니다.",
-    "theme": "이커머스, 신선식품 새벽배송, O2O 플랫폼",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "030200",
-    "company": "KT",
-    "detected_at": "2026-11-26T20:51:48.646022",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "통신 본업의 안정적인 수익성을 기반으로 AI, 클라우드, IDC 등 B2B 신사업의 성장 기대감이 높아지며 기업 가치 재평가가 이루어지고 있습니다. 배당 매력 및 주주환원 정책 강화도 긍정적인 요인입니다.",
-    "theme": "통신, AI/클라우드/IDC, 디지털 전환, 미디어 콘텐츠, 배당주",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "007660",
-    "company": "이수페타시스",
-    "detected_at": "2026-11-26T20:52:06.125247",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "2026년 기준, AI 가속기 및 서버용 고다층 인쇄회로기판(MLB)의 핵심 공급사임에도 불구하고, 일시적인 AI 서버 시장의 성장 둔화 우려나 고객사의 재고 조정, 혹은 고평가 논란에 따른 기관의 단기적인 차익 실현 매물이 출회된 것으로 보입니다.",
-    "theme": "AI반도체, 고다층 PCB (MLB)",
-    "watch_score": 6.5
-  },
-  {
-    "ticker": "069510",
-    "company": "에스텍",
-    "detected_at": "2026-11-26T20:51:29.066991",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "차량용 스피커 등 음향기기 수요 증가에 따른 매출 성장 기대감이 반영되고 있습니다. 글로벌 시장에서의 자회사 확장을 통한 사업 다각화 전망도 주가에 긍정적인 영향을 주고 있습니다.",
-    "theme": "차량용 음향기기, 전장부품",
-    "watch_score": 6.0
-  },
-  {
-    "ticker": "005380",
-    "company": "현대차",
-    "detected_at": "2026-11-26T20:52:57.438240",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "전기차 시장의 일시적 둔화 우려, 고금리 환경 지속에 따른 소비 심리 위축, 그리고 글로벌 경제 불확실성이 기관의 차익 실현 및 매도세로 작용했을 가능성이 있습니다.",
-    "theme": "자동차, 전기차, 모빌리티",
-    "watch_score": 6.0
-  },
-  {
-    "ticker": "V",
-    "company": "비자 (Visa)",
-    "detected_at": "2026-11-27T20:34:24.425525",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 경제 회복과 소비 증가세에 힘입어 디지털 결제 및 해외 송금 거래량이 예상치를 상회하며 실적 기대감이 증폭된 것으로 판단됩니다.",
-    "theme": "디지털 결제 / 핀테크",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "000660",
-    "company": "SK하이닉스",
-    "detected_at": "2026-11-27T20:34:56.792643",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 기술 발전과 함께 고대역폭 메모리(HBM) 수요가 폭발적으로 증가하고 있으며, SK하이닉스는 HBM 시장의 선두 주자로서 강력한 성장 기대감을 받고 있습니다. 케이씨와의 지능형 가스 공급장치 특허 공동 출원 등 기술력 강화 노력도 긍정적입니다.",
-    "theme": "AI 반도체, 메모리 반도체, HBM",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "COST",
-    "company": "Costco Wholesale",
-    "detected_at": "2026-11-27T20:34:00.716015",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "역사적 신고가를 돌파하며 강세를 이어가고 있으며, 안정적인 회원제 기반 수익 모델과 전자상거래 부문 확장이 시장에서 긍정적으로 평가받고 있습니다.",
-    "theme": "소비재 유통, 회원제 리테일, 전자상거래",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "036710",
-    "company": "심텍홀딩스",
-    "detected_at": "2026-11-27T20:34:56.792639",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "자회사 심텍의 실적 턴어라운드와 AI 기판 수요 폭증에 따른 긍정적 전망이 나오고 있습니다. 반도체 기판 테마에 대한 매수세 유입으로 투자자 관심이 증가하고 있습니다.",
-    "theme": "AI 반도체, 반도체 기판",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-11-27T20:35:17.410399",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 반도체 업황 회복과 AI 가속화에 따른 고대역폭 메모리(HBM) 및 파운드리 사업 성장 기대감이 주가를 견인한 것으로 분석됩니다.",
-    "theme": "AI반도체, 메모리반도체, 파운드리, 빅테크",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "053800",
-    "company": "안랩",
-    "detected_at": "2026-11-27T20:34:56.792635",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "잇단 해킹 사고로 인해 사이버 보안 규제 강화에 대한 기대감이 커지고 있으며, 글로벌 통합보안 기업으로서의 강력한 시장 영향력이 부각되고 있습니다.",
-    "theme": "사이버 보안, 제로트러스트 보안",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "029460",
-    "company": "케이씨",
-    "detected_at": "2026-11-27T20:34:56.792640",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "SK하이닉스와의 '지능형 가스 공급장치' 특허 공동 출원 소식으로 반도체 관련 기술력 강화 기대감이 높아지고 있습니다. 자산주에서 반도체 성장주로의 변신에 따른 NAV(순자산가치) 할인 축소 기대가 반영되고 있습니다.",
-    "theme": "반도체 장비, AI 반도체 (간접)",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "263860",
-    "company": "지니언스",
-    "detected_at": "2026-11-27T20:34:56.792641",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "금융권 보안 규제 강화에 따른 제로트러스트 보안 솔루션 수요 증가가 기대됩니다. 3분기 영업이익이 274% 증가하는 등 실적 개선세가 뚜렷하게 나타나고 있습니다.",
-    "theme": "사이버 보안, 제로트러스트 보안",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "068270",
-    "company": "셀트리온",
-    "detected_at": "2026-11-27T20:35:52.116817",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "2026년 기준, 바이오시밀러 신제품의 미국 및 유럽 시장 침투 가속화와 신약 개발 파이프라인의 긍정적인 임상 결과 기대감이 외국인 순매수를 유입하며 주가를 끌어올린 것으로 분석됩니다. 특히 블록버스터 오리지널 의약품의 특허 만료에 따른 시장 확대가 긍정적인 영향을 미쳤습니다.",
-    "theme": "바이오시밀러, 바이오신약, 헬스케어",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "006400",
-    "company": "삼성SDI",
-    "detected_at": "2026-11-27T20:36:13.946177",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관의 적극적인 순매수에 힘입어 상승한 것으로 보이며, 프리미엄 전기차 및 ESS향 배터리 판매 호조와 전고체 배터리 개발 진전 기대감이 주가에 긍정적인 영향을 미친 것으로 추정됩니다.",
-    "theme": "2차전지, 전기차 배터리, ESS (에너지 저장장치), 전고체 배터리",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "009150",
-    "company": "삼성전기",
-    "detected_at": "2026-11-27T20:35:17.410407",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "MLCC(적층세라믹콘덴서) 업황 회복 및 AI 서버향 고부가 반도체 기판(FC-BGA)의 수요 증가 기대감이 주가를 끌어올린 것으로 분석됩니다.",
-    "theme": "전자부품, AI서버 부품, MLCC, 반도체 기판 (FC-BGA)",
-    "watch_score": 7.8
-  },
-  {
-    "ticker": "DIS",
-    "company": "The Walt Disney Company",
-    "detected_at": "2026-11-27T20:34:09.589546",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "52주 신고가 돌파를 지속하며 견고한 상승 흐름을 보였고, 핵심 성장 동력인 스트리밍 서비스의 글로벌 확장 및 콘텐츠 강화 전략에 대한 기대감이 반영되었습니다.",
-    "theme": "미디어/엔터테인먼트 (스트리밍)",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "unknown",
-    "company": "인제니아테라퓨틱스(Reg.S)",
-    "detected_at": "2026-11-27T20:34:56.792630",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "'IGT-427'의 임상 3상 적응증이 5개로 확대되며 글로벌 기술이전 성과에 대한 기대감이 높아지고 있습니다. TIE2 플랫폼의 확장성 검증을 통해 안과를 넘어 다양한 질환으로의 적용 가능성이 증가할 것으로 전망됩니다.",
-    "theme": "바이오, 신약 개발",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "012330",
-    "company": "현대모비스",
-    "detected_at": "2026-11-27T20:35:17.410406",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "전기차 및 자율주행 등 미래 모빌리티 핵심 부품의 수주 증가와 전동화 부문 실적 개선 기대감, 그리고 그룹사의 해외 시장 판매 호조가 긍정적으로 작용한 것으로 해석됩니다.",
-    "theme": "미래차/모빌리티, 전장부품, 자율주행",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "326030",
-    "company": "SK바이오팜",
-    "detected_at": "2026-11-27T20:36:13.946178",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관 순매수와 함께 뇌전증 신약 '세노바메이트'의 글로벌 시장 침투 가속화, 파이프라인 확장 기대감 등 긍정적인 회사 소식이 주가 상승을 견인한 것으로 보입니다.",
-    "theme": "바이오, 제약, 중추신경계 (CNS) 신약 개발",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "159950",
-    "company": "디케이티",
-    "detected_at": "2026-11-27T20:34:56.792638",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "휴머노이드 로봇 공급망 확대와 관련된 기대감이 높아지고 있으며, ESS(에너지 저장 시스템) 및 전장 부문에서의 실적 성장 또한 기대되고 있습니다.",
-    "theme": "로봇, ESS, 전장 부품",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "192820",
-    "company": "코스맥스",
-    "detected_at": "2026-11-27T20:35:33.578602",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "장중 기관 순매도에도 불구하고, K-뷰티의 글로벌 인기 지속과 북미 시장을 중심으로 한 해외 ODM 수주 확대 기대감으로 시장의 긍정적 평가를 받으며 상승했습니다.",
-    "theme": "K-뷰티, 화장품 ODM/OEM, 리오프닝",
-    "watch_score": 6.5
-  },
-  {
     "ticker": "NVDA",
     "company": "엔비디아",
     "detected_at": "2026-12-01T00:49:56.876687",
@@ -947,6 +547,156 @@
     "signal": "price_drop",
     "summary": "비트코인 가격 변동성 확대 및 이에 따른 보유 자산 가치 하락 우려로 개장 전 거래에서 15.99% 급락했습니다.",
     "theme": "가상화폐 및 프록시 자산",
+    "watch_score": 6.5
+  },
+  {
+    "ticker": "000660",
+    "company": "SK하이닉스",
+    "detected_at": "2026-12-04T20:13:33.433830",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI 반도체 수요 급증에 따른 고부가가치 메모리(HBM) 실적 호조 기대감과 외국인 순매수 유입으로 주가가 강세를 보였습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.2
+  },
+  {
+    "ticker": "005930",
+    "company": "삼성전자",
+    "detected_at": "2026-12-04T20:13:20.870410",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "장중 외국인 순매도세가 출회되었으나, 글로벌 반도체 업황 턴어라운드 기대감과 AI 메모리 수요 증가로 인해 주가가 급등세를 보였습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "META",
+    "company": "메타",
+    "detected_at": "2026-12-04T20:13:20.870420",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI 광고 솔루션 고도화에 따른 실적 호조세와 메타버스/AI 하드웨어 투자 성과가 부각되면서 주가가 급등했습니다.",
+    "theme": "빅테크",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "034020",
+    "company": "두산에너빌리티",
+    "detected_at": "2026-12-04T20:13:20.870414",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "글로벌 원전 및 SMR(소형모듈원자로) 시장 확대 기대감과 친환경 에너지 전환 정책 수혜로 외국인 매도에도 불구하고 주가가 강하게 급등했습니다.",
+    "theme": "원자력/SMR",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "042700",
+    "company": "한미반도체",
+    "detected_at": "2026-12-04T20:13:54.760441",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI 반도체 필수 공정 장비인 TC 본더의 글로벌 수요 급증 기대감으로 기관 순매도에도 주가 상승 흐름 유지.",
+    "theme": "AI반도체",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "COST",
+    "company": "Costco Wholesale",
+    "detected_at": "2026-12-04T20:12:52.004293",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "회원제 기반의 안정적인 사업 모델과 온라인 매출 증가에 힘입어 역사적 신고가를 돌파하며 상승세를 이어갔습니다.",
+    "theme": "대형유통/필수소비재",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "277810",
+    "company": "레인보우로보틱스",
+    "detected_at": "2026-12-04T20:13:20.870416",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "대기업과의 협동로봇 사업 협력 기대감 및 휴머노이드 로봇 기술 고도화 소식에 힘입어 주가가 가파른 급등세를 기록했습니다.",
+    "theme": "로보틱스",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "009150",
+    "company": "삼성전기",
+    "detected_at": "2026-12-04T20:13:20.870418",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "고부가 MLCC(적층세라믹콘덴서) 및 전장용 부품 실적 개선 기대감이 반영되며 외국인 수급 변동 속에서도 주가가 급등했습니다.",
+    "theme": "AI반도체",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "DIS",
+    "company": "월트 디즈니",
+    "detected_at": "2026-12-04T20:12:46.968049",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "스트리밍 서비스의 글로벌 확장과 콘텐츠 강화 전략 등 다각화된 사업 포트폴리오의 성장 기대감에 힘입어 52주 신고가를 돌파하며 상승세를 이어갔습니다.",
+    "theme": "엔터테인먼트",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "PG",
+    "company": "Procter & Gamble",
+    "detected_at": "2026-12-04T20:12:50.273026",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "프리미엄 제품 비중 확대와 생산성 개선에 힘입어 역사적 신고가를 지속해서 돌파함.",
+    "theme": "필수소비재",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "MRK",
+    "company": "머크 (Merck KGaA)",
+    "detected_at": "2026-12-04T20:13:02.874816",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "바이오의약품, 생명과학, 반도체 소재 등의 견조한 사업 포트폴리오를 바탕으로 52주 신고가를 지속 경신하며 상승세를 이어가고 있습니다.",
+    "theme": "바이오 및 반도체 소재",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "089970",
+    "company": "브이엠",
+    "detected_at": "2026-12-04T20:13:28.033491",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "미국 반도체주 강세에 따른 장비 테마 훈풍과 주력 식각장비의 시장 경쟁력 부각으로 6.9% 상승했습니다.",
+    "theme": "반도체 장비",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "017670",
+    "company": "SK텔레콤",
+    "detected_at": "2026-12-04T20:13:22.872389",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관 투자자들의 대규모 장중 순매수가 유입된 가운데, 통신주의 방어력과 AI 신사업 기대감이 부각되며 주가가 강세를 보였습니다.",
+    "theme": "통신/AI",
+    "watch_score": 7.0
+  },
+  {
+    "ticker": "HEIO",
+    "company": "Heineken Holding",
+    "detected_at": "2026-12-04T20:12:54.925210",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "역사적 신고가 돌파를 이어가며 강세를 보였습니다.",
+    "theme": "필수소비재",
+    "watch_score": 6.5
+  },
+  {
+    "ticker": "HEIA",
+    "company": "하이네켄",
+    "detected_at": "2026-12-04T20:12:58.736344",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "아시아 시장 매출 증가와 프리미엄 제품군 강화에 대한 기대로 52주 신고가를 돌파하며 상승세를 이어가고 있습니다.",
+    "theme": "글로벌 소비재",
     "watch_score": 6.5
   }
 ]
