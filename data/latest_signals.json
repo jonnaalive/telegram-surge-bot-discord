@@ -698,5 +698,55 @@
     "summary": "아시아 시장 매출 증가와 프리미엄 제품군 강화에 대한 기대로 52주 신고가를 돌파하며 상승세를 이어가고 있습니다.",
     "theme": "글로벌 소비재",
     "watch_score": 6.5
+  },
+  {
+    "ticker": "005930",
+    "company": "삼성전자",
+    "detected_at": "2026-12-05T19:45:33.052489",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "글로벌 NAND 플래시 비트 출하량 기준 시장점유율 24%로 세계 1위를 유지하며 메모리반도체 업황 호조의 수혜를 받고 있음.",
+    "theme": "반도체",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "000660",
+    "company": "SK하이닉스",
+    "detected_at": "2026-12-05T19:45:33.052494",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "글로벌 NAND 시장에서 비트 출하량 기준 21%의 점유율로 2위를 기록하며 메모리반도체 가격 상승 및 실적 개선 기대감이 부각됨.",
+    "theme": "반도체",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "구글",
+    "detected_at": "2026-12-05T19:45:34.395306",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "차세대 AI 모델 'Gemini 4 Neon'의 API 처리량 100조 토큰 돌파 및 유료 구독자 수 급증 등 AI 사업의 폭발적 성장 모멘텀 확인.",
+    "theme": "빅테크",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "MSFT",
+    "company": "마이크로소프트",
+    "detected_at": "2026-12-05T19:45:29.089945",
+    "source_bot": "surge",
+    "signal": "price_drop",
+    "summary": "앤스로픽(Anthropic)이 마이크로소프트 오피스와 엑셀에 직접 대항하는 AI 업무용 소프트웨어 제품군을 공개하면서 핵심 사업 부문의 경쟁 심화 우려가 부각되어 주가가 하락함.",
+    "theme": "빅테크",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "AAPL",
+    "company": "애플",
+    "detected_at": "2026-12-05T19:45:33.052496",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "신형 iPhone 출시 효과에 힘입어 주요 NAND 공급사인 키옥시아(Kioxia) 등의 수요를 견인하며 하드웨어 생태계의 견조함이 부각됨.",
+    "theme": "빅테크",
+    "watch_score": 8.0
   }
 ]
