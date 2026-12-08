@@ -1,255 +1,5 @@
 [
   {
-    "ticker": "NVDA",
-    "company": "엔비디아",
-    "detected_at": "2026-12-01T00:49:56.876687",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "엔비디아의 연례 GTC(GPU Technology Conference) 컨퍼런스 개막 소식이 AI 기술 혁신 및 신제품 발표에 대한 시장의 높은 기대감을 반영하며 주가 급등을 이끌었습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "000660",
-    "company": "SK하이닉스",
-    "detected_at": "2026-12-01T00:50:48.927533",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 반도체(HBM) 시장의 리더십과 전반적인 반도체 업황 회복 기대감으로 급등했습니다. 케이씨와의 지능형 가스 공급장치 특허 공동 출원도 긍정적 요인으로 작용했습니다.",
-    "theme": "AI 반도체, HBM, 메모리 반도체",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "053800",
-    "company": "안랩",
-    "detected_at": "2026-12-01T00:50:48.927524",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "한국거래소 정보 유출로 인한 보안주 전반의 강세가 나타났습니다. AI 해킹 확산에 따른 실시간 공격 차단 기술 강화 기대감도 더해졌습니다.",
-    "theme": "사이버 보안, AI 보안",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "007660",
-    "company": "이수페타시스",
-    "detected_at": "2026-12-01T00:51:06.967883",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 데이터센터 및 고성능 컴퓨팅(HPC) 수요 증가에 따른 고다층 인쇄회로기판(MLB)의 실적 개선 기대감과 엔비디아 등 글로벌 고객사 공급 확대 소식으로 급등했으며, 외국인 순매수세가 유입되었습니다.",
-    "theme": "AI 반도체, PCB, 데이터센터",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "277810",
-    "company": "로보티즈",
-    "detected_at": "2026-12-01T00:51:50.030364",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "기관의 순매도세는 단기적인 주가 하락 압력을 가하며, 로봇 산업 개화 지연 또는 성장 기대감 대비 실적 부진 우려가 반영된 것일 수 있습니다.",
-    "theme": "로봇, 로봇 부품 (엑추에이터), 로봇 솔루션",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "042700",
-    "company": "한미반도체",
-    "detected_at": "2026-12-01T00:52:17.493075",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "메시지에서는 외국인 순매도 종목으로 언급되었으나, HBM 제조 공정의 필수 장비인 TC 본더 등 AI 반도체 후공정 장비 시장의 독보적인 기술력과 성장 기대감이 주가를 끌어올렸을 수 있습니다.",
-    "theme": "HBM, AI반도체, 반도체 장비, 후공정",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "DIS",
-    "company": "The Walt Disney Company",
-    "detected_at": "2026-12-01T00:49:36.170303",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "52주 신고가 돌파를 지속하며 시장의 강한 매수세와 긍정적인 기업 전망을 반영하고 있으며, 이는 핵심 사업 부문의 회복 및 성장 기대감을 나타냅니다.",
-    "theme": "글로벌 미디어 및 엔터테인먼트 (스트리밍, 테마파크, 콘텐츠 IP)",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "MRVL",
-    "company": "마벨",
-    "detected_at": "2026-12-01T00:49:47.594408",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "메시지에서 마벨은 델, 씨게이트 등과 함께 서버 관련주로 언급되며 20일 이동평균선까지 반등하며 단기적인 기술적 회복세를 보이고 있습니다. 이는 데이터센터 및 네트워킹 시장의 회복 기대감에 따른 것으로 분석됩니다.",
-    "theme": "데이터센터 네트워킹, AI 인프라, 반도체 IP",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "263860",
-    "company": "지니언스",
-    "detected_at": "2026-12-01T00:50:48.927515",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "한국거래소 정보 유출 사건으로 보안주가 주목받으며 상승 기대감. 네트워크 접근제어 솔루션 및 제로트러스트 보안 솔루션의 강력한 성장세가 부각되었습니다.",
-    "theme": "사이버 보안, 제로트러스트 보안",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "022220",
-    "company": "케이씨",
-    "detected_at": "2026-12-01T00:50:48.927530",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "EU 양자암호 의무화 추진에 관련 기술 보유 기업으로 주목받고 있습니다. SK하이닉스와의 지능형 가스 공급장치 특허 공동 출원에 따른 기술 경쟁력 강화 기대감도 반영되었습니다.",
-    "theme": "양자 암호, 반도체 장비",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "042520",
-    "company": "라온시큐어",
-    "detected_at": "2026-12-01T00:51:50.030354",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관 매수세 유입은 블록체인 기반의 분산신원인증(DID) 및 생체인증 기술의 시장 확대 가능성에 대한 긍정적 평가가 반영된 것으로 풀이됩니다.",
-    "theme": "블록체인 기반 보안, 생체인증, DID (분산신원인증)",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "ANF",
-    "company": "Abercrombie & Fitch Co.",
-    "detected_at": "2026-12-01T00:49:26.142877",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "52주 신고가 돌파를 이어가며 강한 상승 모멘텀을 보여주고 있으며, 젊은 소비층 대상 브랜드 전략 성공과 디지털 채널 확장으로 인한 실적 성장이 기대됩니다.",
-    "theme": "프리미엄 라이프스타일 리테일 / 브랜드 재건",
-    "watch_score": 7.8
-  },
-  {
-    "ticker": "INTC",
-    "company": "인텔",
-    "detected_at": "2026-12-01T00:49:47.594401",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "메시지 내용에 따르면 인텔은 서버 관련주의 일환으로 20일 이동평균선을 돌파 시도하며 단기적인 기술적 반등 흐름을 보이는 것으로 판단됩니다. 이는 서버 시장 전반의 긍정적 모멘텀 기대감에 기인합니다.",
-    "theme": "서버 반도체, AI 반도체, 데이터센터",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "251970",
-    "company": "펌텍코리아",
-    "detected_at": "2026-12-01T00:50:48.927531",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "K뷰티 수요 증가에 따른 화장품 용기 품귀 현상으로 생산 증설 기대감이 커졌습니다. 7공장 부지 확보를 통한 생산 능력 확대와 K뷰티 호황 수혜 지속이 전망됩니다.",
-    "theme": "K뷰티, 화장품 용기, 생산 설비 증설",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "065440",
-    "company": "엘티씨",
-    "detected_at": "2026-12-01T00:51:50.030350",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관 순매수세 유입은 기업의 펀더멘탈 강화 또는 성장 모멘텀에 대한 긍정적인 전망을 반영한 것으로 해석됩니다.",
-    "theme": "반도체 소재, 디스플레이 소재",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "229640",
-    "company": "샘씨엔에스",
-    "detected_at": "2026-12-01T00:51:50.030369",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "기관 순매도세는 시장의 단기적인 실적 우려 또는 과열된 투자 심리에 대한 차익 실현으로 판단되며, 주가 하락 압력으로 작용할 수 있습니다.",
-    "theme": "반도체 테스트 장비 부품 (프로브 카드용 세라믹 STF)",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "034020",
-    "company": "두산에너빌리티",
-    "detected_at": "2026-12-01T00:52:17.493073",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "메시지에서는 외국인 순매도 종목으로 언급되었으나, SMR(소형모듈원전) 및 해상풍력 등 신재생에너지 관련 수주 기대감과 정부의 에너지 정책 지원 가능성이 주가에 긍정적으로 작용하며 급등했을 수 있습니다.",
-    "theme": "원자력 발전 (SMR), 신재생에너지, 전력 인프라",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "unknown",
-    "company": "인제니아테라퓨틱스",
-    "detected_at": "2026-12-01T00:50:48.927526",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "'MK-8748'의 글로벌 3상 진입과 MSD로부터 68억원을 수령한 성과에 대한 긍정적 반응이 나타났습니다. IGT-427의 임상 3상 적응증 확대에 따른 기술 개발 기대감도 반영되었습니다.",
-    "theme": "바이오, 신약 개발, 임상 3상",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "006400",
-    "company": "삼성SDI",
-    "detected_at": "2026-12-01T00:51:06.967879",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "전기차 및 에너지 저장 시스템(ESS) 시장의 중장기적인 성장에 대한 기대감과 전고체 배터리 기술 경쟁력 부각으로 전반적인 상승 흐름을 보였으나, 당일 외국인 순매도는 단기적인 차익 실현 또는 업황 둔화 우려를 반영한 것으로 해석됩니다.",
-    "theme": "2차전지, 전기차, ESS, 전고체 배터리",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "039490",
-    "company": "키움증권",
-    "detected_at": "2026-12-01T00:51:50.030343",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관의 순매수세가 유입되어 긍정적인 투자 심리가 형성되었으며, 이는 향후 주가 상승에 대한 기대를 반영합니다.",
-    "theme": "증권, 온라인 브로커리지, 자산관리",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "006800",
-    "company": "미래에셋증권",
-    "detected_at": "2026-12-01T00:51:50.030356",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관의 순매수가 관측되어 기업의 글로벌 투자 역량 및 자산관리 부문의 실적 개선 기대감이 반영된 것으로 보입니다.",
-    "theme": "증권, 글로벌 투자, 자산관리",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "290550",
-    "company": "디케이티",
-    "detected_at": "2026-12-01T00:51:50.030367",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "기관의 순매도가 나타나며, 전방 스마트폰 시장의 불확실성 또는 특정 고객사 매출 의존도에 대한 우려가 반영된 것으로 보입니다.",
-    "theme": "스마트폰 부품, FPCB (연성인쇄회로기판) 모듈",
-    "watch_score": 6.5
-  },
-  {
-    "ticker": "052400",
-    "company": "유캐스트",
-    "detected_at": "2026-12-01T00:51:50.030362",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "기관 순매도세는 단기적인 실적 부진 우려나 시장 기대치 하회 가능성에 대한 반응으로 보이며, 주가에 하락 압력을 가할 수 있습니다.",
-    "theme": "보안 솔루션, 영상 감시 시스템",
-    "watch_score": 6.0
-  },
-  {
-    "ticker": "241710",
-    "company": "코스메카코리아",
-    "detected_at": "2026-12-01T00:51:50.030373",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "기관 순매도가 관측되어, 단기적인 실적 부담 또는 과도한 시장 기대치 조정이 필요한 시점으로 판단되며 주가 하락 압력으로 작용할 수 있습니다.",
-    "theme": "화장품 OEM/ODM, 스킨케어, 색조 화장품",
-    "watch_score": 6.0
-  },
-  {
-    "ticker": "028300",
-    "company": "HLB",
-    "detected_at": "2026-12-01T00:51:06.967881",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "간암 신약 '리보세라닙'과 '캄렐리주맙' 병용요법의 미국 식품의약국(FDA) 승인 기대감이 주가 급등을 견인하고 있으나, 당일 외국인 순매도는 이벤트 결과에 대한 불확실성과 단기 차익 실현 압박을 보여줍니다.",
-    "theme": "바이오, 제약, 항암 신약",
-    "watch_score": 6.0
-  },
-  {
     "ticker": "000660",
     "company": "SK하이닉스",
     "detected_at": "2026-12-02T09:58:08.492298",
@@ -752,21 +502,21 @@
   {
     "ticker": "000660",
     "company": "SK하이닉스",
-    "detected_at": "2026-12-08T01:05:50.760070",
+    "detected_at": "2026-12-08T22:56:47.180101",
     "source_bot": "surge",
     "signal": "price_surge",
-    "summary": "장중 외국인의 대규모 순매도세에도 불구하고 AI 반도체 향 HBM(고대역폭메모리) 수요 강세와 업황 호조 기대감으로 주가가 강세를 보였습니다.",
+    "summary": "케이씨와의 지능형 가스 공급장치 특허 공동 출원 등 반도체 생태계 협력 강화 소식",
     "theme": "AI반도체",
     "watch_score": 9.0
   },
   {
     "ticker": "PANW",
     "company": "Palo Alto Networks",
-    "detected_at": "2026-12-08T01:05:39.497191",
+    "detected_at": "2026-12-08T22:56:29.298750",
     "source_bot": "surge",
     "signal": "price_surge",
-    "summary": "역사적 신고가 돌파를 지속하며 클라우드 및 AI 기반 사이버 보안 플랫폼 수요에 따른 강세를 보이고 있습니다.",
-    "theme": "사이버보안",
+    "summary": "클라우드 보안 및 AI 기반 사이버 보안 솔루션의 고성장에 힘입어 역사적 신고가를 돌파하며 강세를 보였습니다.",
+    "theme": "사이버보안/AI",
     "watch_score": 8.5
   },
   {
@@ -792,21 +542,21 @@
   {
     "ticker": "000270",
     "company": "기아",
-    "detected_at": "2026-12-08T01:05:50.760074",
+    "detected_at": "2026-12-08T22:56:58.839151",
     "source_bot": "surge",
     "signal": "price_surge",
-    "summary": "외국인의 강한 순매수 유입과 함께 우수한 실적 펀더멘털 및 주주환원 정책 기대감이 부각되며 주가가 급등했습니다.",
+    "summary": "외국인의 대규모 순매수세가 유입되면서 수급 개선과 함께 완성차 수출 호조 기대감이 주가 상승을 견인했습니다.",
     "theme": "자동차",
-    "watch_score": 8.0
+    "watch_score": 7.5
   },
   {
     "ticker": "DIS",
     "company": "월트 디즈니",
-    "detected_at": "2026-12-08T01:05:38.428550",
+    "detected_at": "2026-12-08T22:56:34.359240",
     "source_bot": "surge",
     "signal": "price_surge",
-    "summary": "스트리밍 서비스의 글로벌 확장과 강력한 콘텐츠 경쟁력을 바탕으로 52주 신고가를 경신하며 상승세를 이어갔습니다.",
-    "theme": "빅테크",
+    "summary": "스트리밍 서비스의 글로벌 확장과 콘텐츠 강화 전략을 바탕으로 52주 신고가 돌파 흐름을 지속하고 있습니다.",
+    "theme": "빅테크/엔터테인먼트",
     "watch_score": 7.5
   },
   {
@@ -867,6 +617,126 @@
     "signal": "price_surge",
     "summary": "당일 장중 기관 수급에서 순매도 상위에 올랐으나, 52주 신고가 채널의 급등 관측 리스트에 반영되며 변동성이 확대됨.",
     "theme": "2차전지",
+    "watch_score": 6.5
+  },
+  {
+    "ticker": "NVDA",
+    "company": "엔비디아",
+    "detected_at": "2026-12-08T22:56:36.576382",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "지연되었던 분기 보고서의 적기 제출 예상으로 인해 재무 투명성 및 지배구조에 대한 투자자 우려가 해소될 것이라는 기대감 작용.",
+    "theme": "AI반도체",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "267250",
+    "company": "HD현대",
+    "detected_at": "2026-12-08T22:57:05.888959",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "미국 LNG선 수주 기대감과 자회사 성장 및 주주가치 제고 기대감이 맞물려 주가가 강세를 보였습니다.",
+    "theme": "조선/LNG",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "unknown",
+    "company": "에이엘로봇",
+    "detected_at": "2026-12-08T22:56:47.180087",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "일본 SE사에 관절형 토크센서 양산품 공급 시작 기대감과 고정밀 지능형 보정 알고리즘 기술 부각",
+    "theme": "로봇/센서",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "053800",
+    "company": "안랩",
+    "detected_at": "2026-12-08T22:56:47.180092",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI 보안 솔루션 '안랩 AI 플러스' 출시 기대감 및 사이버보안부문 대상 수상으로 신뢰도 상승",
+    "theme": "사이버보안",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "236200",
+    "company": "슈프리마",
+    "detected_at": "2026-12-08T22:56:47.180094",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI 기반 얼굴인식 솔루션 및 클라우드 서비스 확장 기대감, 데이터센터 및 해외 매출 성장 전망",
+    "theme": "통합보안/출입통제",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "005490",
+    "company": "POSCO홀딩스",
+    "detected_at": "2026-12-08T22:57:12.352255",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "장중 외국인의 강한 순매수 유입과 함께 철강 및 2차전지 소재 사업에 대한 기대감이 복합적으로 작용하며 주가가 상승세를 보임.",
+    "theme": "2차전지",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "170790",
+    "company": "파이오링크",
+    "detected_at": "2026-12-08T22:57:17.965840",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI발 암호체계 위협 우려에 따른 사이버보안 및 데이터센터 투자 수혜 기대감과 AI 인프라 보안 패키지 공동 개발 소식이 부각되며 급등세를 기록했습니다.",
+    "theme": "사이버보안",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "067920",
+    "company": "이글루",
+    "detected_at": "2026-12-08T22:56:47.180081",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "보안주 매수세 유입 및 SIEM 시장 점유율 1위 경쟁력 부각으로 상한가 기록",
+    "theme": "사이버보안",
+    "watch_score": 7.0
+  },
+  {
+    "ticker": "029460",
+    "company": "케이씨",
+    "detected_at": "2026-12-08T22:56:47.180099",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "SK하이닉스와 지능형 가스 공급장치 특허 공동 출원 및 아스트라운용 매각에 따른 가치 재평가 기대감",
+    "theme": "반도체 장비/부품",
+    "watch_score": 7.0
+  },
+  {
+    "ticker": "007700",
+    "company": "F&F홀딩스",
+    "detected_at": "2026-12-08T22:57:19.636754",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "'주가 누르기 방지법'에 대한 기대감과 자본시장대전환위원회의 활동 개시에 따른 지주사 전반의 주주환원 강화 기대감으로 급등했습니다.",
+    "theme": "지주사/주주환원",
+    "watch_score": 7.0
+  },
+  {
+    "ticker": "TSLA",
+    "company": "테슬라",
+    "detected_at": "2026-12-08T22:56:28.122134",
+    "source_bot": "surge",
+    "signal": "price_drop",
+    "summary": "연준의 금리 인상 준비와 맞물려 주요 기술주 전반에 신중한 분위기가 형성되면서 하락세를 기록했습니다.",
+    "theme": "2차전지",
+    "watch_score": 6.5
+  },
+  {
+    "ticker": "192820",
+    "company": "코스맥스",
+    "detected_at": "2026-12-08T22:56:59.931204",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관의 순매도 종목으로 분류되었으나, 장중 변동성과 업종 내 수급 유입 기대감으로 인해 시장의 주목을 받음.",
+    "theme": "화장품",
     "watch_score": 6.5
   }
 ]
