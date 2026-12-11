@@ -1,155 +1,5 @@
 [
   {
-    "ticker": "267260",
-    "company": "HD현대일렉트릭",
-    "detected_at": "2026-12-03T14:19:27.138126",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "52주 최대 거래량 돌파와 함께 전력기기 슈퍼사이클 지속 및 북미 중심의 변압기 수요 급증으로 20% 이상 급등함.",
-    "theme": "전력기기",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-12-03T14:19:34.202879",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인 투자자의 강한 장중 순매수 유입과 반도체 업황 개선 기대감이 맞물리며 주가가 급등세를 기록했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "000660",
-    "company": "SK하이닉스",
-    "detected_at": "2026-12-03T14:19:38.102864",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관 투자자들의 집중적인 순매수세가 유입되며 AI 핵심 밸류체인으로서의 가치가 부각되어 강세를 기록했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "034020",
-    "company": "두산에너빌리티",
-    "detected_at": "2026-12-03T14:19:34.202917",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인 수급 집중과 함께 원전 및 SMR(소형모듈원전), 가스터빈 등 친환경 에너지 인프라 수주 기대감이 부각되며 급등했습니다.",
-    "theme": "원자력/SMR",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "META",
-    "company": "메타",
-    "detected_at": "2026-12-03T14:19:38.102869",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 기술 투자 성과 가시화 및 디지털 광고 시장 회복 기대감으로 글로벌 빅테크 자금이 유입되며 상승했습니다.",
-    "theme": "빅테크",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "NVDA",
-    "company": "엔비디아",
-    "detected_at": "2026-12-03T14:19:23.250319",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "젠슨 황 CEO의 중국으로의 칩 전용 인정과 워싱턴의 수출 통제 조사 강화로 인해 주가가 3.3% 하락했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "015760",
-    "company": "한국전력",
-    "detected_at": "2026-12-03T14:19:34.202911",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인 대규모 순매수 유입과 더불어 실적 개선 및 전력망 인프라 투자 확대 기대감이 반영되면서 급등했습니다.",
-    "theme": "전력인프라",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "V",
-    "company": "비자",
-    "detected_at": "2026-12-03T14:19:14.872443",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 소비재 및 결제 시장에서의 안정적인 성장세와 함께 주가 상승 흐름을 보이고 있음.",
-    "theme": "핀테크/결제",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "MRK",
-    "company": "머크 (Merck KGaA)",
-    "detected_at": "2026-12-03T14:19:17.474814",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "바이오의약품, 생명과학, 반도체 소재 등의 사업 경쟁력을 바탕으로 52주 신고가를 지속 경신하며 강세를 보이고 있습니다.",
-    "theme": "바이오/제약",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "DIS",
-    "company": "The Walt Disney Company",
-    "detected_at": "2026-12-03T14:19:19.091201",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "강력한 콘텐츠 경쟁력과 스트리밍 사업의 글로벌 확장에 힘입어 52주 신고가를 지속 경신하며 상승세를 보이고 있음.",
-    "theme": "엔터테인먼트",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "068270",
-    "company": "셀트리온",
-    "detected_at": "2026-12-03T14:19:38.102867",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "바이오 섹터 전반에 대한 수급 개선 및 신제품 글로벌 출시 기대감 등으로 기관 매도세에도 불구하고 주가 변동성을 보였습니다.",
-    "theme": "바이오",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "066970",
-    "company": "엘앤에프",
-    "detected_at": "2026-12-03T14:19:40.551824",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "당일 장중 외국인 순매수 유입 및 2차전지 업종 반등 기대감에 따라 주가가 강세를 보였습니다.",
-    "theme": "2차전지",
-    "watch_score": 6.5
-  },
-  {
-    "ticker": "006400",
-    "company": "삼성SDI",
-    "detected_at": "2026-12-03T14:19:55.563040",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관 순매도 종목에 포함되었으나, 전반적인 시장 수급 및 섹터 내 순환매 과정에서 주가 변동성이 확대되었습니다.",
-    "theme": "2차전지",
-    "watch_score": 6.5
-  },
-  {
-    "ticker": "INTC",
-    "company": "인텔",
-    "detected_at": "2026-12-03T14:19:55.563044",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "파운드리 사업부 분할 기대감 및 미국 정부의 반도체 지원법(CHIPS Act) 관련 수혜 기대감으로 매수세가 유입되었습니다.",
-    "theme": "AI반도체",
-    "watch_score": 6.0
-  },
-  {
-    "ticker": "MSTR",
-    "company": "MicroStrategy",
-    "detected_at": "2026-12-03T14:19:24.492609",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "비트코인 가격 변동성 확대 및 이에 따른 보유 자산 가치 하락 우려로 개장 전 거래에서 15.99% 급락했습니다.",
-    "theme": "가상화폐 및 프록시 자산",
-    "watch_score": 6.5
-  },
-  {
     "ticker": "000660",
     "company": "SK하이닉스",
     "detected_at": "2026-12-04T20:13:33.433830",
@@ -698,5 +548,75 @@
     "summary": "최근 비트코인 시장의 급락세 및 매도 여파로 인해 암호화폐 노출도가 높은 동사 주가 역시 단기적인 조정을 받았습니다.",
     "theme": "핀테크/가상자산",
     "watch_score": 6.0
+  },
+  {
+    "ticker": "000660",
+    "company": "SK하이닉스",
+    "detected_at": "2026-12-11T05:06:52.842188",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 순매도 종목에 포함되었으나, 고부가가치 제품인 HBM(고대역폭메모리) 시장에서의 독보적 지위와 실적 개선 기대감으로 주가는 강한 상승세를 나타냈습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "042700",
+    "company": "한미반도체",
+    "detected_at": "2026-12-11T05:06:52.842190",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 순매도세에도 불구하고 TC 본더 등 AI 반도체 핵심 장비의 글로벌 수요 폭증에 힘입어 주가가 급등세를 기록했습니다.",
+    "theme": "AI반도체",
+    "watch_score": 8.8
+  },
+  {
+    "ticker": "005930",
+    "company": "삼성전자",
+    "detected_at": "2026-12-11T05:06:52.842183",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인의 당일 대규모 순매도세 출회에도 불구하고, 글로벌 반도체 업황 개선 기대감과 AI 메모리 수요 증가로 인해 주가가 강세를 보였습니다.",
+    "theme": "AI반도체",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "192820",
+    "company": "코스맥스",
+    "detected_at": "2026-12-11T05:06:56.726647",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "로레알 북아시아 '2026 지속가능성 최우수 파트너' 선정 및 북미 크리에이터 시상식 개최로 글로벌 인지도 강화 전망",
+    "theme": "K-뷰티/화장품",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "MSFT",
+    "company": "마이크로소프트",
+    "detected_at": "2026-12-11T05:06:48.802710",
+    "source_bot": "surge",
+    "signal": "price_drop",
+    "summary": "앤스로픽(Anthropic)이 마이크로소프트 오피스와 엑셀에 직접 대항하는 AI 업무용 소프트웨어 제품군을 공개함에 따라 핵심 사업 부문의 경쟁 심화 우려가 부각되어 주가가 하락함.",
+    "theme": "빅테크",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "009150",
+    "company": "삼성전기",
+    "detected_at": "2026-12-11T05:06:54.229482",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관의 장중 순매도세 출회 및 시장 수급 변동성 속에서도 전장용 MLCC 및 AI 서버용 기판 등 핵심 사업 부문의 실적 기대감으로 급등세를 기록했습니다.",
+    "theme": "IT부품",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "280360",
+    "company": "롯데웰푸드",
+    "detected_at": "2026-12-11T05:06:55.511429",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "푸드사업 독립경영 체제 전환에 따른 적자 해소 기대감과 3분기 호실적 및 해외 사업 성장세가 부각되며 상승세를 기록함.",
+    "theme": "음식료/해외수출",
+    "watch_score": 7.5
   }
 ]
