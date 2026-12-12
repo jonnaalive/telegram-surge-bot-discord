@@ -1,155 +1,5 @@
 [
   {
-    "ticker": "000660",
-    "company": "SK하이닉스",
-    "detected_at": "2026-12-04T20:13:33.433830",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 반도체 수요 급증에 따른 고부가가치 메모리(HBM) 실적 호조 기대감과 외국인 순매수 유입으로 주가가 강세를 보였습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.2
-  },
-  {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-12-04T20:13:20.870410",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "장중 외국인 순매도세가 출회되었으나, 글로벌 반도체 업황 턴어라운드 기대감과 AI 메모리 수요 증가로 인해 주가가 급등세를 보였습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "META",
-    "company": "메타",
-    "detected_at": "2026-12-04T20:13:20.870420",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 광고 솔루션 고도화에 따른 실적 호조세와 메타버스/AI 하드웨어 투자 성과가 부각되면서 주가가 급등했습니다.",
-    "theme": "빅테크",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "034020",
-    "company": "두산에너빌리티",
-    "detected_at": "2026-12-04T20:13:20.870414",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 원전 및 SMR(소형모듈원자로) 시장 확대 기대감과 친환경 에너지 전환 정책 수혜로 외국인 매도에도 불구하고 주가가 강하게 급등했습니다.",
-    "theme": "원자력/SMR",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "042700",
-    "company": "한미반도체",
-    "detected_at": "2026-12-04T20:13:54.760441",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 반도체 필수 공정 장비인 TC 본더의 글로벌 수요 급증 기대감으로 기관 순매도에도 주가 상승 흐름 유지.",
-    "theme": "AI반도체",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "COST",
-    "company": "Costco Wholesale",
-    "detected_at": "2026-12-04T20:12:52.004293",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "회원제 기반의 안정적인 사업 모델과 온라인 매출 증가에 힘입어 역사적 신고가를 돌파하며 상승세를 이어갔습니다.",
-    "theme": "대형유통/필수소비재",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "277810",
-    "company": "레인보우로보틱스",
-    "detected_at": "2026-12-04T20:13:20.870416",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "대기업과의 협동로봇 사업 협력 기대감 및 휴머노이드 로봇 기술 고도화 소식에 힘입어 주가가 가파른 급등세를 기록했습니다.",
-    "theme": "로보틱스",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "009150",
-    "company": "삼성전기",
-    "detected_at": "2026-12-04T20:13:20.870418",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "고부가 MLCC(적층세라믹콘덴서) 및 전장용 부품 실적 개선 기대감이 반영되며 외국인 수급 변동 속에서도 주가가 급등했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "DIS",
-    "company": "월트 디즈니",
-    "detected_at": "2026-12-04T20:12:46.968049",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "스트리밍 서비스의 글로벌 확장과 콘텐츠 강화 전략 등 다각화된 사업 포트폴리오의 성장 기대감에 힘입어 52주 신고가를 돌파하며 상승세를 이어갔습니다.",
-    "theme": "엔터테인먼트",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "PG",
-    "company": "Procter & Gamble",
-    "detected_at": "2026-12-04T20:12:50.273026",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "프리미엄 제품 비중 확대와 생산성 개선에 힘입어 역사적 신고가를 지속해서 돌파함.",
-    "theme": "필수소비재",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "MRK",
-    "company": "머크 (Merck KGaA)",
-    "detected_at": "2026-12-04T20:13:02.874816",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "바이오의약품, 생명과학, 반도체 소재 등의 견조한 사업 포트폴리오를 바탕으로 52주 신고가를 지속 경신하며 상승세를 이어가고 있습니다.",
-    "theme": "바이오 및 반도체 소재",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "089970",
-    "company": "브이엠",
-    "detected_at": "2026-12-04T20:13:28.033491",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "미국 반도체주 강세에 따른 장비 테마 훈풍과 주력 식각장비의 시장 경쟁력 부각으로 6.9% 상승했습니다.",
-    "theme": "반도체 장비",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "017670",
-    "company": "SK텔레콤",
-    "detected_at": "2026-12-04T20:13:22.872389",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관 투자자들의 대규모 장중 순매수가 유입된 가운데, 통신주의 방어력과 AI 신사업 기대감이 부각되며 주가가 강세를 보였습니다.",
-    "theme": "통신/AI",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "HEIO",
-    "company": "Heineken Holding",
-    "detected_at": "2026-12-04T20:12:54.925210",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "역사적 신고가 돌파를 이어가며 강세를 보였습니다.",
-    "theme": "필수소비재",
-    "watch_score": 6.5
-  },
-  {
-    "ticker": "HEIA",
-    "company": "하이네켄",
-    "detected_at": "2026-12-04T20:12:58.736344",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "아시아 시장 매출 증가와 프리미엄 제품군 강화에 대한 기대로 52주 신고가를 돌파하며 상승세를 이어가고 있습니다.",
-    "theme": "글로벌 소비재",
-    "watch_score": 6.5
-  },
-  {
     "ticker": "005930",
     "company": "삼성전자",
     "detected_at": "2026-12-05T19:45:33.052489",
@@ -618,5 +468,45 @@
     "summary": "푸드사업 독립경영 체제 전환에 따른 적자 해소 기대감과 3분기 호실적 및 해외 사업 성장세가 부각되며 상승세를 기록함.",
     "theme": "음식료/해외수출",
     "watch_score": 7.5
+  },
+  {
+    "ticker": "000660",
+    "company": "SK하이닉스",
+    "detected_at": "2026-12-12T04:57:28.584738",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI용 HBM 시장에서의 독보적인 기술력과 점유율을 바탕으로 외국인 수급 및 기관 매수세가 유입되며 주가가 급등했습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "MU",
+    "company": "마이크론",
+    "detected_at": "2026-12-12T04:57:28.584741",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "글로벌 메모리 반도체 3강 중 하나로서 HBM3e 양산 본격화 및 업황 턴어라운드 기대감이 부각되며 나스닥 시장에서 급등세를 기록했습니다.",
+    "theme": "AI반도체",
+    "watch_score": 8.8
+  },
+  {
+    "ticker": "005930",
+    "company": "삼성전자",
+    "detected_at": "2026-12-12T04:57:28.584733",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인의 대규모 순매도세 속에서도 메모리 반도체 업황 개선 및 AI 반도체 밸류체인 기대감으로 주가가 강세를 보였습니다.",
+    "theme": "AI반도체",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "267260",
+    "company": "HD현대일렉트릭",
+    "detected_at": "2026-12-12T04:57:30.264103",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "글로벌 전력망 인프라 투자 확대 및 데이터센터 전력 수요 급증에 따른 수혜로 기관 순매수가 유입되며 강세를 보임.",
+    "theme": "전력기기",
+    "watch_score": 8.5
   }
 ]
