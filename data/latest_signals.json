@@ -1,55 +1,5 @@
 [
   {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-12-05T19:45:33.052489",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 NAND 플래시 비트 출하량 기준 시장점유율 24%로 세계 1위를 유지하며 메모리반도체 업황 호조의 수혜를 받고 있음.",
-    "theme": "반도체",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "000660",
-    "company": "SK하이닉스",
-    "detected_at": "2026-12-05T19:45:33.052494",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 NAND 시장에서 비트 출하량 기준 21%의 점유율로 2위를 기록하며 메모리반도체 가격 상승 및 실적 개선 기대감이 부각됨.",
-    "theme": "반도체",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "GOOGL",
-    "company": "구글",
-    "detected_at": "2026-12-05T19:45:34.395306",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "차세대 AI 모델 'Gemini 4 Neon'의 API 처리량 100조 토큰 돌파 및 유료 구독자 수 급증 등 AI 사업의 폭발적 성장 모멘텀 확인.",
-    "theme": "빅테크",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "MSFT",
-    "company": "마이크로소프트",
-    "detected_at": "2026-12-05T19:45:29.089945",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "앤스로픽(Anthropic)이 마이크로소프트 오피스와 엑셀에 직접 대항하는 AI 업무용 소프트웨어 제품군을 공개하면서 핵심 사업 부문의 경쟁 심화 우려가 부각되어 주가가 하락함.",
-    "theme": "빅테크",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "AAPL",
-    "company": "애플",
-    "detected_at": "2026-12-05T19:45:33.052496",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "신형 iPhone 출시 효과에 힘입어 주요 NAND 공급사인 키옥시아(Kioxia) 등의 수요를 견인하며 하드웨어 생태계의 견조함이 부각됨.",
-    "theme": "빅테크",
-    "watch_score": 8.0
-  },
-  {
     "ticker": "000660",
     "company": "SK하이닉스",
     "detected_at": "2026-12-08T22:56:47.180101",
@@ -508,5 +458,75 @@
     "summary": "글로벌 전력망 인프라 투자 확대 및 데이터센터 전력 수요 급증에 따른 수혜로 기관 순매수가 유입되며 강세를 보임.",
     "theme": "전력기기",
     "watch_score": 8.5
+  },
+  {
+    "ticker": "000660",
+    "company": "SK하이닉스",
+    "detected_at": "2026-12-14T03:03:54.772299",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 순매수 상위 종목으로 유입되면서, AI 전용 고대역폭메모리(HBM) 시장에서의 독보적 지위와 실적 호조 전망이 주가 상승을 견인했습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "005930",
+    "company": "삼성전자",
+    "detected_at": "2026-12-14T03:03:54.772293",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 투자자의 대규모 순매도가 출회되었으나, 메모리 반도체 업황 개선 기대감 및 HBM 경쟁력 회복 전망으로 장중 주가 변동성이 확대되며 급등세를 보였습니다.",
+    "theme": "AI반도체",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "192820",
+    "company": "코스맥스",
+    "detected_at": "2026-12-14T03:03:59.953149",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "글로벌 화장품 ODM 수요 증가 및 실적 호조 기대감에 힘입어 52주 신고가를 경신하며 상승세를 이어가고 있습니다.",
+    "theme": "화장품/ODM",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "006400",
+    "company": "삼성SDI",
+    "detected_at": "2026-12-14T03:03:54.772300",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 장중 순매수 유입과 함께, 북미 및 유럽 지역의 전기차(EV) 배터리 수요 회복 및 신기술(전고체 배터리 등) 상용화 기대감이 매수세를 자극했습니다.",
+    "theme": "2차전지",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "042510",
+    "company": "라온시큐어",
+    "detected_at": "2026-12-14T03:04:02.349832",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "금융권 해킹 우려 확산과 AI 모의해킹 및 데이터 보안 솔루션의 'AI 확인서' 획득에 따른 AI 보안 사업 강화 기대감으로 급등했습니다.",
+    "theme": "보안/AI보안",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "411080",
+    "company": "샌즈랩",
+    "detected_at": "2026-12-14T03:03:57.806671",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "소프트웨어 투자 확대 기대감과 금융권 AI 해킹 사고로 인한 보안 솔루션 수요 증가 전망에 따라 급등했습니다.",
+    "theme": "사이버보안",
+    "watch_score": 6.5
+  },
+  {
+    "ticker": "173130",
+    "company": "오파스넷",
+    "detected_at": "2026-12-14T03:03:58.875737",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "클라우드 및 AI 서비스 수혜 기대감에 따른 IT서비스 업종 강세와 주식배당 단주 소각 발표에 따른 투자 심리 개선이 복합적으로 작용함.",
+    "theme": "AI서비스 및 클라우드",
+    "watch_score": 6.5
   }
 ]
