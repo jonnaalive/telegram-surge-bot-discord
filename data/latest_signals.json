@@ -2,116 +2,6 @@
   {
     "ticker": "000660",
     "company": "SK하이닉스",
-    "detected_at": "2026-12-10T02:08:23.458818",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI용 HBM(고대역폭메모리) 시장에서의 주도권 유지와 외국인 순매수 기대감이 반영된 강세",
-    "theme": "AI반도체",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "267260",
-    "company": "HD현대일렉트릭",
-    "detected_at": "2026-12-10T02:08:23.458821",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 전력망 교체 수요와 데이터센터 확충에 따른 변압기 수출 호조 지속",
-    "theme": "전력기기",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "GOOGL",
-    "company": "구글",
-    "detected_at": "2026-12-10T02:08:17.173626",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "양자 컴퓨팅의 암호화폐 보안 위협에 대한 구글의 보고서로 인해 우려가 완화되며 암호화폐 관련주와 함께 비트코인 반등을 견인했습니다.",
-    "theme": "양자컴퓨팅",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-12-10T02:08:23.458812",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인 투자자의 수급 유입 및 메모리 반도체 업황 개선 기대감에 따른 주가 상승",
-    "theme": "AI반도체",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "MA",
-    "company": "Mastercard",
-    "detected_at": "2026-12-10T02:08:13.317802",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "역사적 신고가를 신규 돌파하며 글로벌 결제 네트워크의 강한 모멘텀과 투자 심리가 유입되었습니다.",
-    "theme": "핀테크/결제서비스",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "V",
-    "company": "비자",
-    "detected_at": "2026-12-10T02:08:14.778104",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "역사적 신고가를 신규 돌파하며 글로벌 결제 시장에서의 독보적 지위와 안정적인 실적 기대감이 반영되었습니다.",
-    "theme": "핀테크/결제네트워크",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "192820",
-    "company": "코스맥스",
-    "detected_at": "2026-12-10T02:08:21.210675",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 화장품 ODM 수요 증가 및 실적 호조 기대감 속에서 52주 신고가를 다시 돌파하며 강세를 보이고 있습니다.",
-    "theme": "화장품/ODM",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "MSFT",
-    "company": "마이크로소프트",
-    "detected_at": "2026-12-10T02:08:02.209485",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "앤스로픽(Anthropic)이 마이크로소프트 오피스와 엑셀에 직접 대항하는 AI 업무용 소프트웨어 제품군을 공개하면서 핵심 사업 부문의 경쟁 심화 우려가 부각되어 주가가 하락함.",
-    "theme": "빅테크",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "044800",
-    "company": "코스맥스비티아이",
-    "detected_at": "2026-12-10T02:08:24.403508",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "화장품 및 건강기능식품 ODM 업황 호조 기대감과 함께 52주 신고가를 경신하며 매수세가 유입되었습니다.",
-    "theme": "화장품/ODM",
-    "watch_score": 7.0
-  },
-  {
-    "ticker": "015760",
-    "company": "한국전력",
-    "detected_at": "2026-12-10T02:08:27.650689",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관의 순매도 종목에 포함되었으나, 전력 수요 증가 및 에너지 정책 기대감 등으로 장중 주가가 상승세를 나타냈습니다.",
-    "theme": "전력인프라",
-    "watch_score": 6.5
-  },
-  {
-    "ticker": "SQ",
-    "company": "블록",
-    "detected_at": "2026-12-10T02:08:18.934264",
-    "source_bot": "surge",
-    "signal": "price_drop",
-    "summary": "최근 비트코인 시장의 급락세 및 매도 여파로 인해 암호화폐 노출도가 높은 동사 주가 역시 단기적인 조정을 받았습니다.",
-    "theme": "핀테크/가상자산",
-    "watch_score": 6.0
-  },
-  {
-    "ticker": "000660",
-    "company": "SK하이닉스",
     "detected_at": "2026-12-11T05:06:52.842188",
     "source_bot": "surge",
     "signal": "price_surge",
@@ -538,5 +428,35 @@
     "summary": "유럽연합 일반법원의 런:아이(Run:ai) 인수 관련 기업결합 심사 소송에서 이탈리아 경쟁당국의 절차적 하자(기한 준수 실패)로 인해 유럽위원회의 심사 개시 결정이 일부 뒤집히는 등 규제 불확실성이 지속되면서 투자 심리가 위축됨.",
     "theme": "빅테크",
     "watch_score": 8.0
+  },
+  {
+    "ticker": "000660",
+    "company": "SK하이닉스",
+    "detected_at": "2026-12-17T17:31:12.634156",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 투자자의 강도 높은 순매수가 집중되면서 HBM 시장 주도권 유지 및 실적 개선 기대감으로 급등했습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.5
+  },
+  {
+    "ticker": "005930",
+    "company": "삼성전자",
+    "detected_at": "2026-12-17T17:31:12.634151",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "장중 외국인의 강한 순매수 유입과 반도체 업황 턴어라운드 기대감이 맞물려 주가가 급등세를 기록했습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "263750",
+    "company": "펄어비스",
+    "detected_at": "2026-12-17T17:31:12.634158",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 수급 유입 및 신작 '붉은사막' 관련 모멘텀 및 기대감이 반영되며 주가가 강세를 보였습니다.",
+    "theme": "게임/엔터",
+    "watch_score": 6.0
   }
 ]
