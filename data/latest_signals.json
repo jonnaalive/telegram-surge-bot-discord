@@ -1,115 +1,5 @@
 [
   {
-    "ticker": "000660",
-    "company": "SK하이닉스",
-    "detected_at": "2026-12-12T04:57:28.584738",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI용 HBM 시장에서의 독보적인 기술력과 점유율을 바탕으로 외국인 수급 및 기관 매수세가 유입되며 주가가 급등했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "MU",
-    "company": "마이크론",
-    "detected_at": "2026-12-12T04:57:28.584741",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 메모리 반도체 3강 중 하나로서 HBM3e 양산 본격화 및 업황 턴어라운드 기대감이 부각되며 나스닥 시장에서 급등세를 기록했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 8.8
-  },
-  {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-12-12T04:57:28.584733",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인의 대규모 순매도세 속에서도 메모리 반도체 업황 개선 및 AI 반도체 밸류체인 기대감으로 주가가 강세를 보였습니다.",
-    "theme": "AI반도체",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "267260",
-    "company": "HD현대일렉트릭",
-    "detected_at": "2026-12-12T04:57:30.264103",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 전력망 인프라 투자 확대 및 데이터센터 전력 수요 급증에 따른 수혜로 기관 순매수가 유입되며 강세를 보임.",
-    "theme": "전력기기",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "000660",
-    "company": "SK하이닉스",
-    "detected_at": "2026-12-14T03:03:54.772299",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인 순매수 상위 종목으로 유입되면서, AI 전용 고대역폭메모리(HBM) 시장에서의 독보적 지위와 실적 호조 전망이 주가 상승을 견인했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-12-14T03:03:54.772293",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인 투자자의 대규모 순매도가 출회되었으나, 메모리 반도체 업황 개선 기대감 및 HBM 경쟁력 회복 전망으로 장중 주가 변동성이 확대되며 급등세를 보였습니다.",
-    "theme": "AI반도체",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "192820",
-    "company": "코스맥스",
-    "detected_at": "2026-12-14T03:03:59.953149",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 화장품 ODM 수요 증가 및 실적 호조 기대감에 힘입어 52주 신고가를 경신하며 상승세를 이어가고 있습니다.",
-    "theme": "화장품/ODM",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "006400",
-    "company": "삼성SDI",
-    "detected_at": "2026-12-14T03:03:54.772300",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인 장중 순매수 유입과 함께, 북미 및 유럽 지역의 전기차(EV) 배터리 수요 회복 및 신기술(전고체 배터리 등) 상용화 기대감이 매수세를 자극했습니다.",
-    "theme": "2차전지",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "042510",
-    "company": "라온시큐어",
-    "detected_at": "2026-12-14T03:04:02.349832",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "금융권 해킹 우려 확산과 AI 모의해킹 및 데이터 보안 솔루션의 'AI 확인서' 획득에 따른 AI 보안 사업 강화 기대감으로 급등했습니다.",
-    "theme": "보안/AI보안",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "411080",
-    "company": "샌즈랩",
-    "detected_at": "2026-12-14T03:03:57.806671",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "소프트웨어 투자 확대 기대감과 금융권 AI 해킹 사고로 인한 보안 솔루션 수요 증가 전망에 따라 급등했습니다.",
-    "theme": "사이버보안",
-    "watch_score": 6.5
-  },
-  {
-    "ticker": "173130",
-    "company": "오파스넷",
-    "detected_at": "2026-12-14T03:03:58.875737",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "클라우드 및 AI 서비스 수혜 기대감에 따른 IT서비스 업종 강세와 주식배당 단주 소각 발표에 따른 투자 심리 개선이 복합적으로 작용함.",
-    "theme": "AI서비스 및 클라우드",
-    "watch_score": 6.5
-  },
-  {
     "ticker": "437730",
     "company": "삼현",
     "detected_at": "2026-12-15T09:22:30.507177",
@@ -447,6 +337,96 @@
     "signal": "price_surge",
     "summary": "다우데이타의 금융 특화 양자내성암호 기술 진출 및 BTQ와의 합작을 통한 최소 사용료 확보 기대감으로 보안주가 강세를 보이며 주가가 상승했습니다.",
     "theme": "양자보안",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "000660",
+    "company": "SK하이닉스",
+    "detected_at": "2026-12-21T20:41:43.138934",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관의 강한 순매수세가 유입되며 AI 반도체 선도주로서의 저력을 보이며 주가가 급등했습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.5
+  },
+  {
+    "ticker": "005930",
+    "company": "삼성전자",
+    "detected_at": "2026-12-21T20:41:43.138928",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "장중 기관 순매수 유입과 함께 반도체 업황 개선 기대감이 작용하며 주가가 강세를 보였습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "NET",
+    "company": "Cloudflare",
+    "detected_at": "2026-12-21T20:41:22.739211",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "역사적 신고가 돌파를 이어가며 강한 상승세를 기록함.",
+    "theme": "클라우드 보안 및 인프라",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "PLTR",
+    "company": "Palantir Technologies",
+    "detected_at": "2026-12-21T20:41:25.877098",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI 및 방위산업 데이터 솔루션 수요 지속 속 역사적 신고가를 신규 돌파하며 강세를 보임.",
+    "theme": "빅테크",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "MU",
+    "company": "마이크론 테크놀로지",
+    "detected_at": "2026-12-21T20:41:30.524700",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "타이트한 메모리 공급 여건과 AI 관련 수요의 지속 전망에도 불구하고 실적 발표 후 주가 하락이 과도하다는 분석이 제기되며 매수세가 유입됨.",
+    "theme": "AI반도체",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "CSCO",
+    "company": "Cisco Systems",
+    "detected_at": "2026-12-21T20:41:18.620277",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "역사적 신고가 경신을 이어가며 견조한 상승세를 기록 중입니다.",
+    "theme": "네트워크 인프라 및 보안",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "012330",
+    "company": "현대모비스",
+    "detected_at": "2026-12-21T20:41:43.138936",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "장중 기관의 수급 집중과 함께 완성차 그룹의 전동화 및 소프트웨어 중심 자동차(SDV) 전환 기대감이 반영되었습니다.",
+    "theme": "자동차/전동화",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "006400",
+    "company": "삼성SDI",
+    "detected_at": "2026-12-21T20:41:49.948206",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "당일 장중 기관의 순매도세에도 불구하고, 2차전지 업황 반등 기대감 및 신기술(전고체 배터리 등) 모멘텀으로 주가가 급등세를 기록했습니다.",
+    "theme": "2차전지",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "003670",
+    "company": "포스코퓨처엠",
+    "detected_at": "2026-12-21T20:41:49.948211",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관의 순매도 물량 출회에도 불구하고, 양·음극재 등 2차전지 소재 밸류체인에 대한 저가 매수세 유입 및 전방 산업 개선 기대감으로 급등했습니다.",
+    "theme": "2차전지",
     "watch_score": 7.5
   }
 ]
