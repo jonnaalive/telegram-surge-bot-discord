@@ -2,36 +2,6 @@
   {
     "ticker": "000660",
     "company": "SK하이닉스",
-    "detected_at": "2026-12-17T17:31:12.634156",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인 투자자의 강도 높은 순매수가 집중되면서 HBM 시장 주도권 유지 및 실적 개선 기대감으로 급등했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.5
-  },
-  {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-12-17T17:31:12.634151",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "장중 외국인의 강한 순매수 유입과 반도체 업황 턴어라운드 기대감이 맞물려 주가가 급등세를 기록했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.0
-  },
-  {
-    "ticker": "263750",
-    "company": "펄어비스",
-    "detected_at": "2026-12-17T17:31:12.634158",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인 수급 유입 및 신작 '붉은사막' 관련 모멘텀 및 기대감이 반영되며 주가가 강세를 보였습니다.",
-    "theme": "게임/엔터",
-    "watch_score": 6.0
-  },
-  {
-    "ticker": "000660",
-    "company": "SK하이닉스",
     "detected_at": "2026-12-18T17:16:15.546634",
     "source_bot": "surge",
     "signal": "price_surge",
@@ -418,5 +388,195 @@
     "summary": "52주 신고가를 경신하며 강세를 보이고 있으나, 거래대금이 다소 적은 상태에서 장중 상승세를 기록 중이다.",
     "theme": "화장품/건강기능식품",
     "watch_score": 6.0
+  },
+  {
+    "ticker": "000660",
+    "company": "SK하이닉스",
+    "detected_at": "2026-12-24T18:11:50.574642",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관 투자자들의 강한 장중 순매수세가 집중되며 HBM 리더십 부각에 따른 주가 급등세가 나타났습니다.",
+    "theme": "AI반도체",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "AMZN",
+    "company": "아마존",
+    "detected_at": "2026-12-24T18:11:20.043711",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "민간 발전 회사인 탤런 에너지(Talen Energy)와의 원전 전력 장기 공급 계약 체결로 데이터센터 전력 확보에 대한 기대감이 부각됨.",
+    "theme": "AI데이터센터 전력",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "NET",
+    "company": "Cloudflare",
+    "detected_at": "2026-12-24T18:11:21.275273",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "클라우드 기반 네트워크 보안 및 성능 최적화 솔루션에 대한 수요 확대와 인터넷 트래픽 증가에 힘입어 역사적 신고가를 돌파했습니다.",
+    "theme": "클라우드 보안",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "PANW",
+    "company": "Palo Alto Networks",
+    "detected_at": "2026-12-24T18:11:30.236780",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "역사적 신고가 경신 흐름을 이어가며 견조한 상승세를 기록함.",
+    "theme": "사이버보안",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "PLTR",
+    "company": "Palantir Technologies",
+    "detected_at": "2026-12-24T18:11:31.267291",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "역사적 신고가를 신규 돌파하며 정부 및 대기업 대상 AI 데이터 분석 소프트웨어의 강력한 성장 모멘텀을 증명했습니다.",
+    "theme": "빅테크",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "V",
+    "company": "Visa",
+    "detected_at": "2026-12-24T18:11:40.418246",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "글로벌 결제 네트워크의 독점적 지위와 디지털 결제 솔루션 수요 증가에 힘입어 역사적 신고가 돌파 흐름을 지속하고 있습니다.",
+    "theme": "핀테크/결제",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "005930",
+    "company": "삼성전자",
+    "detected_at": "2026-12-24T18:11:50.574637",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "장중 기관 순매수 유입과 함께 메모리 반도체 업황 개선 기대감이 작용하며 주가가 강세를 보였습니다.",
+    "theme": "반도체",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "TMO",
+    "company": "Thermo Fisher Scientific",
+    "detected_at": "2026-12-24T18:11:18.824236",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "생명과학 및 진단 분야의 글로벌 리더로서 혁신적 기술 개발과 전략적 인수합병을 바탕으로 역사적 신고가 돌파를 이어가고 있음.",
+    "theme": "바이오",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "SHOP",
+    "company": "Shopify",
+    "detected_at": "2026-12-24T18:11:25.383982",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "글로벌 시장 확장과 신규 서비스 출시에 대한 기대감 및 실적 모멘텀이 이어지며 52주 신고가를 신규 돌파했습니다.",
+    "theme": "빅테크",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "MA",
+    "company": "Mastercard",
+    "detected_at": "2026-12-24T18:11:39.170351",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "역사적 신고가를 신규 돌파하며 강한 상승세를 기록함.",
+    "theme": "핀테크/디지털결제",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "012330",
+    "company": "현대모비스",
+    "detected_at": "2026-12-24T18:11:47.868164",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 투자자의 강한 순매수세가 유입된 가운데, 완성차 실적 호조 및 주주환원 정책 기대감이 부각되며 주가가 급등했습니다.",
+    "theme": "자동차/부품",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "034020",
+    "company": "두산에너빌리티",
+    "detected_at": "2026-12-24T18:11:52.979740",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 순매도 종목으로 분류되었으나 최근 원전 수출 및 SMR(소형모듈원자로) 관련 기대감으로 주가가 강세를 보이고 있음.",
+    "theme": "원자력/SMR",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "DIS",
+    "company": "월트 디즈니",
+    "detected_at": "2026-12-24T18:11:26.559401",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "스트리밍 서비스의 글로벌 확장과 강력한 콘텐츠 경쟁력을 바탕으로 52주 신고가를 경신하며 상승세를 이어가고 있습니다.",
+    "theme": "엔터테인먼트/미디어",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "CSCO",
+    "company": "Cisco Systems",
+    "detected_at": "2026-12-24T18:11:35.334887",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기업들의 디지털 전환 수요 증가와 클라우드·보안 솔루션 성장에 힘입어 역사적 신고가 돌파를 이어가고 있음.",
+    "theme": "네트워크/보안",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "006400",
+    "company": "삼성SDI",
+    "detected_at": "2026-12-24T18:11:47.868159",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "당일 장중 외국인 순매수 유입과 함께 2차전지 업종 반등 기대감이 작용하며 주가가 급등세를 기록했습니다.",
+    "theme": "2차전지",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "000270",
+    "company": "기아",
+    "detected_at": "2026-12-24T18:11:50.574644",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관의 저가 매수세 및 순매수 유입과 함께 견조한 실적 전망이 부각되며 상승세를 기록했습니다.",
+    "theme": "자동차",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "066570",
+    "company": "LG전자",
+    "detected_at": "2026-12-24T18:11:50.574647",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "장중 기관 순매수 유입이 집중되면서 전장(VS) 사업의 성장 기대감이 주가 상승을 견인했습니다.",
+    "theme": "전장부품",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "017670",
+    "company": "SK텔레콤",
+    "detected_at": "2026-12-24T18:11:52.979746",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "당일 장중 외국인 순매수 유입과 함께 안정적인 통신 사업을 기반으로 한 AI 및 밸류업(주주환원) 기대감이 작용하며 상승세를 기록함.",
+    "theme": "통신/AI",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "003670",
+    "company": "포스코퓨처엠",
+    "detected_at": "2026-12-24T18:11:55.557970",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관의 순매도 종목으로 분류되었으나 메시지 내 '급등'으로 분류되어 변동성 확대 국면에서의 기술적 반등 및 수급 변화가 나타나고 있습니다.",
+    "theme": "2차전지",
+    "watch_score": 7.0
   }
 ]
