@@ -2,66 +2,6 @@
   {
     "ticker": "000660",
     "company": "SK하이닉스",
-    "detected_at": "2026-12-18T17:16:15.546634",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관의 강한 당일 순매수 유입과 함께 AI 메모리 반도체(HBM) 수요 호조 지속에 대한 기대감으로 주가가 급등세를 기록했습니다.",
-    "theme": "AI반도체",
-    "watch_score": 9.2
-  },
-  {
-    "ticker": "PANW",
-    "company": "Palo Alto Networks",
-    "detected_at": "2026-12-18T17:15:36.142172",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 기반 사이버 보안 플랫폼 및 차세대 방화벽 등 핵심 사업의 성장세가 부각되며 역사적 신고가를 재돌파했습니다.",
-    "theme": "사이버보안",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "TMO",
-    "company": "Thermo Fisher Scientific",
-    "detected_at": "2026-12-18T17:15:23.727922",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "생명과학 및 진단 분야의 글로벌 리더로서의 입지를 바탕으로 역사적 신고가를 신규 돌파하며 강세를 보였습니다.",
-    "theme": "바이오",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "NET",
-    "company": "Cloudflare",
-    "detected_at": "2026-12-18T17:15:25.072798",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "네트워크 보안 및 클라우드 인프라 수요 확대에 힘입어 역사적 신고가를 재돌파하며 강세를 보였습니다.",
-    "theme": "사이버보안/클라우드",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "012330",
-    "company": "현대모비스",
-    "detected_at": "2026-12-18T17:16:15.546637",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "장중 기관 순매수가 집중된 가운데, 완성차 판매 호조 및 주주환원 정책 강화 기대감이 맞물리며 주가가 강세를 보였습니다.",
-    "theme": "자동차/주주환원",
-    "watch_score": 7.8
-  },
-  {
-    "ticker": "023590",
-    "company": "다우기술",
-    "detected_at": "2026-12-18T17:16:22.065591",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "다우데이타의 금융 특화 양자내성암호 기술 진출 및 BTQ와의 합작을 통한 최소 사용료 확보 기대감으로 보안주가 강세를 보이며 주가가 상승했습니다.",
-    "theme": "양자보안",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "000660",
-    "company": "SK하이닉스",
     "detected_at": "2026-12-21T20:41:43.138934",
     "source_bot": "surge",
     "signal": "price_surge",
@@ -578,5 +518,65 @@
     "summary": "기관의 순매도 종목으로 분류되었으나 메시지 내 '급등'으로 분류되어 변동성 확대 국면에서의 기술적 반등 및 수급 변화가 나타나고 있습니다.",
     "theme": "2차전지",
     "watch_score": 7.0
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "구글",
+    "detected_at": "2026-12-25T18:12:32.113921",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "제미나이 4 네온 2(Gemini 4 Neon 2) 출시 임박 및 AGI 개발 가속화 기대감 반영",
+    "theme": "인공지능(AI)",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "AMZN",
+    "company": "아마존",
+    "detected_at": "2026-12-25T18:12:36.949036",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "데이터센터 인프라 및 물류 로봇 도입 등 AI 및 클라우드 생태계 확장에 따른 수혜 기대감이 작용함.",
+    "theme": "빅테크",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "CSCO",
+    "company": "시스코",
+    "detected_at": "2026-12-25T18:12:36.949038",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI 해킹 확산에 따른 보안 네트워크 수요 증가와 내년 AI 인프라 매출 기대감으로 사상 최대 분기 실적을 기록하며 시총 5,000억 달러를 회복함.",
+    "theme": "보안 네트워크",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "V",
+    "company": "비자",
+    "detected_at": "2026-12-25T18:12:36.949041",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "미국 연말 소매판매 호조와 함께 결제주 전반이 강세를 보였고, 안전자산 지위 부각 및 목표주가 상향 조정이 호재로 작용함.",
+    "theme": "핀테크/결제",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "MA",
+    "company": "마스터카드",
+    "detected_at": "2026-12-25T18:12:36.949043",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "4년 만에 가장 좋은 연말 소매판매 실적 집계를 발표하며 결제주 동반 역사적 신고가를 돌파함.",
+    "theme": "핀테크/결제",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "BA",
+    "company": "보잉",
+    "detected_at": "2026-12-25T18:12:36.949045",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "에바항공 등 대규모 항공기 주문 소식과 함께 항공우주 및 부품 공급망 전반의 수주 모멘텀이 강화됨.",
+    "theme": "항공우주",
+    "watch_score": 7.5
   }
 ]
