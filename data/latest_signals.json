@@ -2,136 +2,6 @@
   {
     "ticker": "000660",
     "company": "SK하이닉스",
-    "detected_at": "2026-12-23T18:33:16.063089",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "장중 기관의 강한 순매수세가 유입되면서 주가가 상승세를 보임.",
-    "theme": "AI반도체",
-    "watch_score": 9.2
-  },
-  {
-    "ticker": "META",
-    "company": "메타",
-    "detected_at": "2026-12-23T18:33:26.125604",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 기반 광고 효율성 증대와 오픈소스 LLM(Llama 시리즈) 생태계 확장에 따른 실적 성장 기대감으로 투자 심리가 개선되며 주가가 상승했습니다.",
-    "theme": "빅테크",
-    "watch_score": 8.8
-  },
-  {
-    "ticker": "V",
-    "company": "Visa",
-    "detected_at": "2026-12-23T18:32:57.887077",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 결제 네트워크의 독점적 지위와 디지털 결제 솔루션 성장에 힘입어 역사적 신고가를 경신하며 강세를 보였습니다.",
-    "theme": "핀테크 및 결제서비스",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "005930",
-    "company": "삼성전자",
-    "detected_at": "2026-12-23T18:33:08.712629",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "장중 외국인의 강한 순매수 유입과 함께 대형주 전반의 수급 개선세가 반영되며 상승세를 기록함.",
-    "theme": "반도체",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "034020",
-    "company": "두산에너빌리티",
-    "detected_at": "2026-12-23T18:33:16.063094",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관 투자자의 집중적인 순매수 유입과 함께 원전 및 SMR(소형모듈원자로) 관련 기대감이 반영되며 급등함.",
-    "theme": "원자력/SMR",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "CSCO",
-    "company": "Cisco Systems",
-    "detected_at": "2026-12-23T18:32:50.353953",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 인프라 투자 확대와 보안 및 클라우드 솔루션의 고성장 기대감으로 역사적 신고가 행진을 지속하고 있음.",
-    "theme": "네트워크 인프라 및 보안",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "005380",
-    "company": "현대차",
-    "detected_at": "2026-12-23T18:33:26.125602",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "기관 투자자의 대규모 순매수가 유입된 가운데, 주주환원 정책 강화 및 해외 시장에서의 견조한 실적 기대감이 부각되며 주가가 강세를 보였습니다.",
-    "theme": "자동차/주주환원",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "000270",
-    "company": "기아",
-    "detected_at": "2026-12-23T18:33:08.712635",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "외국인의 순매수세가 집중되면서 자동차 업종 대형주로서 수급 모멘텀을 확보함.",
-    "theme": "자동차",
-    "watch_score": 7.8
-  },
-  {
-    "ticker": "DIS",
-    "company": "월트 디즈니",
-    "detected_at": "2026-12-23T18:32:51.434949",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "스트리밍 서비스의 글로벌 확장과 탄탄한 콘텐츠 강화 전략에 힘입어 52주 신고가를 다시 돌파했습니다.",
-    "theme": "엔터테인먼트/미디어",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "192820",
-    "company": "코스맥스",
-    "detected_at": "2026-12-23T18:33:05.827594",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "글로벌 K-뷰티 브랜드의 수출 호조 및 실적 개선 기대감에 따른 매수세 유입으로 신고가를 기록했습니다.",
-    "theme": "화장품/ODM",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "009150",
-    "company": "삼성전기",
-    "detected_at": "2026-12-23T18:33:08.712637",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "IT 부품 수요 회복 기대감과 함께 외국인 수급이 유입되며 반등세를 나타냄.",
-    "theme": "IT부품/MLCC",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "013580",
-    "company": "계룡건설",
-    "detected_at": "2026-12-23T18:33:31.785030",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "공공기관 지방 이전 기대감과 LH 발주 확대 수혜, 그리고 역대급 수주잔고 보유에 따른 실적 성장세 전망으로 주가가 급등했습니다.",
-    "theme": "건설/LH수혜",
-    "watch_score": 7.5
-  },
-  {
-    "ticker": "044820",
-    "company": "코스맥스비티아이",
-    "detected_at": "2026-12-23T18:33:38.631492",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "52주 신고가를 경신하며 강세를 보이고 있으나, 거래대금이 다소 적은 상태에서 장중 상승세를 기록 중이다.",
-    "theme": "화장품/건강기능식품",
-    "watch_score": 6.0
-  },
-  {
-    "ticker": "000660",
-    "company": "SK하이닉스",
     "detected_at": "2026-12-24T18:11:50.574642",
     "source_bot": "surge",
     "signal": "price_surge",
@@ -608,5 +478,145 @@
     "summary": "미국 천연가스 및 글로벌 LNG 가격 급락 소식에 따라 2027년 연료비 및 구입전력비 부담 완화 기대감이 부각되었으나, 전체적인 유틸리티 섹터의 변동성과 함께 주가가 하락세를 보임.",
     "theme": "유틸리티/에너지",
     "watch_score": 6.5
+  },
+  {
+    "ticker": "000660",
+    "company": "SK하이닉스",
+    "detected_at": "2026-12-30T18:58:05.206338",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관의 단기 순매도에도 불구하고, HBM 시장에서의 독보적 기술력과 엔비디아 향 공급 호조 지속으로 주가가 급등세를 기록함.",
+    "theme": "AI반도체",
+    "watch_score": 9.5
+  },
+  {
+    "ticker": "005930",
+    "company": "삼성전자",
+    "detected_at": "2026-12-30T18:58:05.206332",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "장중 기관 순매도세가 출회되었으나, 글로벌 반도체 업황 회복 기대감과 AI 메모리 수요 증가로 인해 주가가 급등 흐름을 보임.",
+    "theme": "AI반도체",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "PANW",
+    "company": "팔로알토",
+    "detected_at": "2026-12-30T18:58:28.954039",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "미국 내 연이은 사이버 공격으로 비상사태가 선포되는 등 보안 위협이 고조되면서 사상 최고가 행진을 이어감.",
+    "theme": "사이버보안",
+    "watch_score": 9.0
+  },
+  {
+    "ticker": "NET",
+    "company": "클라우드플레어",
+    "detected_at": "2026-12-30T18:57:36.975363",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "FBI의 구글 제미나이 코드 도난 수사 및 영국 RS그룹·독일 한자은행 해킹 등 잇단 사이버 공격 발생으로 인해 보안주 전반에 매수세가 유입되며 역사적 신고가를 재돌파함.",
+    "theme": "사이버보안",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "CSCO",
+    "company": "시스코",
+    "detected_at": "2026-12-30T18:58:28.954037",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "잇단 대규모 해킹 사고와 주 단위 비상사태 선포 등으로 전방위적인 사이버보안 수요가 급증하며 52주 신고가를 경신함.",
+    "theme": "사이버보안",
+    "watch_score": 8.5
+  },
+  {
+    "ticker": "AMZN",
+    "company": "아마존",
+    "detected_at": "2026-12-30T18:57:52.938536",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "아마존웹서비스(AWS)가 일본 NTT와 차세대 통신 기반 IOWN에서 협력 중이라는 닛케이 보도가 전해지며 기술력 확장 기대감이 부각되었다.",
+    "theme": "빅테크",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "068270",
+    "company": "셀트리온",
+    "detected_at": "2026-12-30T18:58:01.272470",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "장중 외국인의 강한 순매수 유입과 함께 글로벌 바이오시밀러 시장에서의 실적 기대감이 작용하며 주가가 상승세를 보였습니다.",
+    "theme": "바이오",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "009150",
+    "company": "삼성전기",
+    "detected_at": "2026-12-30T18:58:05.206343",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "IT 세트 수요 회복 및 전장용 MLCC(적층세라믹콘덴서) 공급 확대 전망에 따라 주가가 강한 급등 흐름을 나타냄.",
+    "theme": "AI반도체",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "구글",
+    "detected_at": "2026-12-30T18:57:10.546601",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "FBI의 구글 제미나이 코드 도난 수사 등 잇단 사이버 공격 및 보안 이슈가 부각되면서 관련 기술 보안 테마가 강세를 보임.",
+    "theme": "빅테크",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "086520",
+    "company": "에코프로",
+    "detected_at": "2026-12-30T18:58:01.272477",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "외국인 투자자의 대규모 순매수세가 유입되며 2차전지 업황 반등 기대감이 주가에 긍정적으로 작용했습니다.",
+    "theme": "2차전지",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "006400",
+    "company": "삼성SDI",
+    "detected_at": "2026-12-30T18:58:05.206341",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "전기차 및 에너지저장장치(ESS) 시장의 점진적 회복 기대감과 북미 투자 모멘텀으로 기관 수급 변화 속에서 주가가 급등함.",
+    "theme": "2차전지",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "471800",
+    "company": "에이엘로봇",
+    "detected_at": "2026-12-30T18:58:13.462472",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "일본 SE사에 대한 관절형 토크센서 양산품 공급 기대감과 글로벌 휴머노이드 시장 진출 추진에 따른 로봇주 강세 영향",
+    "theme": "로봇부품/휴머노이드",
+    "watch_score": 7.5
+  },
+  {
+    "ticker": "009830",
+    "company": "한화솔루션",
+    "detected_at": "2026-12-30T18:58:05.206345",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "기관의 강한 순매수세가 유입된 가운데, 미국 태양광 세액공제(AMPC) 수혜 기대감과 신재생에너지 업황 턴어라운드 전망이 작용함.",
+    "theme": "신재생에너지",
+    "watch_score": 7.0
+  },
+  {
+    "ticker": "067920",
+    "company": "이글루",
+    "detected_at": "2026-12-30T18:58:16.182422",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "AI, SOAR, OT 보안 등 사업 다각화에 따른 성장 기대감과 주력 SIEM 솔루션의 시장점유율 1위 유지가 부각되며 상승세를 기록했습니다.",
+    "theme": "사이버보안",
+    "watch_score": 7.0
   }
 ]
