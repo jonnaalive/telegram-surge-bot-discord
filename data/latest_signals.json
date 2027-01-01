@@ -1,65 +1,5 @@
 [
   {
-    "ticker": "GOOGL",
-    "company": "구글",
-    "detected_at": "2026-12-25T18:12:32.113921",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "제미나이 4 네온 2(Gemini 4 Neon 2) 출시 임박 및 AGI 개발 가속화 기대감 반영",
-    "theme": "인공지능(AI)",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "AMZN",
-    "company": "아마존",
-    "detected_at": "2026-12-25T18:12:36.949036",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "데이터센터 인프라 및 물류 로봇 도입 등 AI 및 클라우드 생태계 확장에 따른 수혜 기대감이 작용함.",
-    "theme": "빅테크",
-    "watch_score": 8.5
-  },
-  {
-    "ticker": "CSCO",
-    "company": "시스코",
-    "detected_at": "2026-12-25T18:12:36.949038",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "AI 해킹 확산에 따른 보안 네트워크 수요 증가와 내년 AI 인프라 매출 기대감으로 사상 최대 분기 실적을 기록하며 시총 5,000억 달러를 회복함.",
-    "theme": "보안 네트워크",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "V",
-    "company": "비자",
-    "detected_at": "2026-12-25T18:12:36.949041",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "미국 연말 소매판매 호조와 함께 결제주 전반이 강세를 보였고, 안전자산 지위 부각 및 목표주가 상향 조정이 호재로 작용함.",
-    "theme": "핀테크/결제",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "MA",
-    "company": "마스터카드",
-    "detected_at": "2026-12-25T18:12:36.949043",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "4년 만에 가장 좋은 연말 소매판매 실적 집계를 발표하며 결제주 동반 역사적 신고가를 돌파함.",
-    "theme": "핀테크/결제",
-    "watch_score": 8.0
-  },
-  {
-    "ticker": "BA",
-    "company": "보잉",
-    "detected_at": "2026-12-25T18:12:36.949045",
-    "source_bot": "surge",
-    "signal": "price_surge",
-    "summary": "에바항공 등 대규모 항공기 주문 소식과 함께 항공우주 및 부품 공급망 전반의 수주 모멘텀이 강화됨.",
-    "theme": "항공우주",
-    "watch_score": 7.5
-  },
-  {
     "ticker": "000660",
     "company": "SK하이닉스",
     "detected_at": "2026-12-28T21:54:22.161433",
@@ -466,6 +406,16 @@
     "source_bot": "surge",
     "signal": "price_surge",
     "summary": "사이버보안 섹터 전반의 강세 분위기 속에서 대형 보안주로 매기가 유입되며 사상 최고가를 경신함.",
+    "theme": "사이버보안",
+    "watch_score": 8.0
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "구글",
+    "detected_at": "2027-01-01T19:20:12.187288",
+    "source_bot": "surge",
+    "signal": "price_surge",
+    "summary": "제미나이 AI 코드가 해커에게 탈취당했다는 보안 사고 소식이 전해진 이후, 사이버보안 이슈가 부각되며 관련 섹터 전반이 강세를 보였습니다.",
     "theme": "사이버보안",
     "watch_score": 8.0
   }
